@@ -1,0 +1,142 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inria Sans', sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #fff;
+    border-bottom: 3px solid #b07a7a;
+    padding: 12px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #a22;
+}
+
+.logo span {
+    color: #333;
+}
+
+.logout {
+    background: #a22;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background: #7a1818;
+}
+
+/* CONTENT WRAPPER */
+.content {
+    padding: 30px 40px;
+}
+
+.content h2 {
+    font-family: 'Inria Serif', serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* LIST CARD WRAPPER (Pengganti tabel agar seperti gambar) */
+.list-wrapper {
+    margin-top: 15px;
+}
+
+.list-card {
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+    margin-bottom: 18px;
+    transition: 0.2s ease;
+}
+
+.list-card:hover {
+    box-shadow: 0 5px 14px rgba(0,0,0,0.12);
+}
+
+.list-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.list-sub {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+/* ACTION BUTTONS */
+.action-btn {
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* ICONS INSIDE BUTTONS */
+.action-btn i {
+    font-size: 14px;
+}
+
+/* EDIT BUTTON */
+.btn-edit {
+    background: #e5a11d;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #c88717;
+}
+
+/* DELETE BUTTON */
+.btn-delete {
+    background: #d23535;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #9e1f1f;
+}
+
+/* VIEW BUTTON (opsional jika ingin lihat detail user) */
+.btn-view {
+    background: #555;
+    color: white;
+}
+
+.btn-view:hover {
+    background: #333;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 14px;
+    color: #777;
+}

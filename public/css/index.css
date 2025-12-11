@@ -1,0 +1,766 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inria Sans", sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 10px 40px;
+    border-bottom: 3px solid #b07a7a;
+    position: sticky;
+    top: 0; /* menempel di bagian atas */
+    z-index: 1000; /* agar berada di atas konten lain */
+    background: #fff; /* agar tidak transparan saat scroll */
+}
+
+.logo img {
+    width: 130px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #a22;
+}
+
+.dashboard {
+    text-align: center;
+    padding: 50px;
+}
+
+.dashboard h2 {
+    font-family: "Inria Serif", serif;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.dashboard p {
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.dashboard-header {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 20px 20px;
+    text-decoration: none;
+}
+
+.page-header h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 26px;
+    color: #a33;
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 100%;
+    margin: auto;
+    padding: 0 20px 40px;
+}
+
+.form-container {
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    width: 100%;
+}
+
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 45px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.toggle-password:hover {
+    color: #a22;
+}
+
+.toggle-password:focus {
+    outline: 2px solid #a22;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    font-family: "Inria Serif", serif;
+    color: #a22;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #666;
+    font-size: 16px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+    font-size: 15px;
+}
+
+.form-group label .required {
+    color: #e74c3c;
+    margin-left: 3px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    font-family: "Inria Sans", sans-serif;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #a22;
+    box-shadow: 0 0 0 3px rgba(170, 34, 34, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-group select {
+    cursor: pointer;
+    background-color: white;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.radio-option,
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.radio-option input[type="radio"],
+.checkbox-option input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #a22;
+}
+
+.radio-option label,
+.checkbox-option label {
+    font-weight: 400;
+    cursor: pointer;
+    margin: 0;
+}
+
+.file-input-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    width: 100%;
+}
+
+.file-input-wrapper input[type="file"] {
+    position: absolute;
+    left: -9999px;
+}
+
+.file-input-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 15px;
+    border: 2px dashed #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #f9f9f9;
+}
+
+.file-input-label:hover {
+    border-color: #a22;
+    background: #fff5f5;
+}
+
+.file-name {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #666;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+th {
+    background-color: #a33;
+    color: white;
+    text-align: left;
+    padding: 14px;
+    font-size: 14px;
+}
+
+td {
+    padding: 12px 14px;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background-color: #fafafa;
+}
+
+/* --- ACTION BUTTONS --- */
+.actions button {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.view {
+    background-color: #3498db;
+    color: white;
+}
+
+.edit {
+    background-color: #f39c12;
+    color: white;
+}
+
+.delete {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* --- CARD SECTION --- */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card h3 {
+    font-family: "Inria Serif", serif;
+    color: #a33;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: #a33;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #811919;
+}
+
+.back-btn {
+    display: inline-block;
+    background-color: #666;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-btn:hover {
+    background-color: #444;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    margin: 20px;
+    font-size: 18px;
+    color: #444;
+}
+
+/* CONTENT */
+.content {
+    padding: 30px 60px;
+}
+
+.content h2 {
+    font-family: "Inria Serif", serif;
+    margin-bottom: 20px;
+}
+
+/* CARD BERITA */
+.news-item,
+.grid article {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.news-item img,
+.grid article img {
+    width: 50%;
+    border-radius: 8px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.review-btn {
+    background-color: #a22;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.review-btn:hover {
+    background-color: #7a1818;
+}
+
+.review-placeholder {
+    color: #777;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* SLIDER SECTION */
+.slider-section {
+    margin-top: 40px;
+}
+
+.slider-section h2 {
+    margin-bottom: 15px;
+    font-family: "Inria Serif";
+}
+
+/* SLIDER */
+.slider {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+}
+
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+.slide {
+    min-width: 260px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    scroll-snap-align: start;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.slide img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.slide h4 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* POPUP */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+}
+
+.popup-content h3 {
+    margin-bottom: 15px;
+}
+
+.popup-content textarea {
+    width: 100%;
+    height: 120px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    resize: none;
+    font-size: 15px;
+    outline: none;
+}
+
+.close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    color: #a22;
+}
+
+footer {
+    text-align: center;
+    margin: 40px 0;
+    color: #555;
+}
+
+/* THREE DOTS MENU */
+.menu-dots {
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    color: #333;
+}
+
+/* DROPDOWN MENU */
+.dropdown {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    display: none;
+    flex-direction: column;
+    padding: 10px 0;
+    z-index: 999;
+}
+
+.dropdown.show {
+    display: flex;
+}
+
+.dropdown a {
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #333;
+    transition: 0.2s;
+}
+
+.dropdown a:hover {
+    background: #f5e3e3;
+    color: #a22;
+}
+
+/* RESPONSIVE — hide normal menu, show 3 dots */
+@media (max-width: 900px) {
+    .menu {
+        display: none;
+    }
+    .menu-dots {
+        display: block;
+    }
+}
+
+/* Review Text Link */
+.give-review {
+    font-size: 12px;
+    color: gray;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.give-review:hover {
+    text-decoration: underline;
+    color: #c0392b;
+}
+
+/* Popup Style */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.popup-box {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.popup-box h3 {
+    margin-bottom: 10px;
+}
+
+.popup-box textarea {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 15px;
+    resize: none;
+}
+
+/* Button Popup */
+.popup-actions button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.popup-actions button:nth-child(1) {
+    background: #ccc;
+}
+
+.popup-actions button:nth-child(2) {
+    background: #c0392b;
+    color: white;
+}
+
+/* DARK MODE */
+body.dark {
+    background: #1e1e1e;
+    color: #e4e4e4;
+}
+
+body.dark table {
+    background: #2a2a2a;
+    color: #e4e4e4;
+    border-color: #444;
+}
+
+body.dark .navbar {
+    background: #111;
+    border-bottom: 1px solid #333;
+}
+
+body.dark .page-header h1,
+body.dark .page-header a {
+    color: #e4e4e4;
+}
+
+body.dark footer {
+    color: #bbb;
+}
+
+/* Button toggle */
+.dark-toggle {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.date {
+    font-size: 14px;
+    opacity: 0.7;
+    margin-top: -5px;
+}
+
+/* TOAST NOTIFICATION */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #4caf50;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 2000;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* POPUP ARTIKEL */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup-box {
+    background: white;
+    padding: 25px;
+    width: 420px;
+    max-width: 90%;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+}
+
+.close-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.close-btn:hover {
+    background: #e60000;
+}
+
+/* Supaya artikel bisa diklik */
+article,
+.news-item {
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+}
+
+.text-center{
+    text-align: center;
+}
